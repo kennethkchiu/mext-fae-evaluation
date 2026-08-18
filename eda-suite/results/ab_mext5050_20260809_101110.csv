@@ -1,0 +1,7 @@
+workload,run,kept,time_s,cold_demand_GBps
+primesim_mem,1,no,80.43,0.6278
+primesim_mem,2,yes,80.07,0.6307
+primesim_mem,3,yes,80.05,0.6308
+sta_mem,1,no,41.22,1194.0833
+sta_mem,2,yes,41.43,1187.9760
+sta_mem,3,yes,41.85,1176.0843

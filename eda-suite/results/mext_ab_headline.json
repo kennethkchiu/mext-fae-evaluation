@@ -1,0 +1,60 @@
+{
+  "note": "Long-job (production-representative) A/B. 410 GB footprint, 755 GB DRAM vs 383+389 GB MEXT. RESULTS_LOG 7.15-7.16.",
+  "ab": [
+    {
+      "tool": "PrimeSim / HSPICE",
+      "sub": "SPICE transient, 20 000 timesteps",
+      "base": 77.8,
+      "mext": 80.24,
+      "pct": 97.0,
+      "delta": 2.44,
+      "cost": 3.1
+    },
+    {
+      "tool": "PrimeTime / Tempus",
+      "sub": "multi-corner STA, 12 000 corners",
+      "base": 119.91,
+      "mext": 127.52,
+      "pct": 94.0,
+      "delta": 7.61,
+      "cost": 6.3
+    }
+  ],
+  "ramview": [
+    {
+      "workload": "PrimeSim",
+      "arm": "no MEXT",
+      "hot": 0.2,
+      "warm": 0.4,
+      "cold": 99.4
+    },
+    {
+      "workload": "PrimeSim",
+      "arm": "MEXT 50/50",
+      "hot": 0.2,
+      "warm": 0.4,
+      "cold": 99.4
+    },
+    {
+      "workload": "PrimeTime",
+      "arm": "no MEXT",
+      "hot": 3.8,
+      "warm": 0.0,
+      "cold": 96.2
+    },
+    {
+      "workload": "PrimeTime",
+      "arm": "MEXT 50/50",
+      "hot": 4.3,
+      "warm": 2.0,
+      "cold": 93.7
+    }
+  ],
+  "predictor": {
+    "sent": 54233249,
+    "found": 54233249,
+    "not_found": 43070433,
+    "train_ok": 258727,
+    "train_total": 269409
+  }
+}

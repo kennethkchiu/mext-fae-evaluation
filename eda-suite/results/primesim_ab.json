@@ -1,0 +1,93 @@
+{
+  "note": "Run-length sweeps, both arms measured, 410 GB footprint, 755 GB DRAM vs 383+389 GB MEXT. RESULTS_LOG 7.15-7.16.",
+  "primesim": {
+    "label": "PrimeSim / HSPICE",
+    "unit": "timesteps",
+    "points": [
+      {
+        "n": 2000,
+        "base": 9.15,
+        "mext": 11.75,
+        "delta": 2.6,
+        "pct": 77.9
+      },
+      {
+        "n": 5000,
+        "base": 20.49,
+        "mext": 22.72,
+        "delta": 2.23,
+        "pct": 90.2
+      },
+      {
+        "n": 20000,
+        "base": 77.8,
+        "mext": 80.24,
+        "delta": 2.44,
+        "pct": 97.0
+      }
+    ],
+    "mean_faultin_s": 2.42
+  },
+  "primetime": {
+    "label": "PrimeTime / Tempus",
+    "unit": "corners",
+    "points": [
+      {
+        "n": 3000,
+        "base": 28.98,
+        "mext": 41.48,
+        "delta": 12.5,
+        "pct": 69.9
+      },
+      {
+        "n": 12000,
+        "base": 119.91,
+        "mext": 127.52,
+        "delta": 7.61,
+        "pct": 94.0
+      }
+    ],
+    "mean_faultin_s": 10.05
+  },
+  "ramview": [
+    {
+      "workload": "PrimeSim",
+      "arm": "no MEXT",
+      "tracked": 348.1,
+      "hot": 0.2,
+      "warm": 0.4,
+      "cold": 99.4
+    },
+    {
+      "workload": "PrimeSim",
+      "arm": "MEXT 50/50",
+      "tracked": 347.6,
+      "hot": 0.2,
+      "warm": 0.4,
+      "cold": 99.4
+    },
+    {
+      "workload": "PrimeTime",
+      "arm": "no MEXT",
+      "tracked": 410.3,
+      "hot": 3.8,
+      "warm": 0.0,
+      "cold": 96.2
+    },
+    {
+      "workload": "PrimeTime",
+      "arm": "MEXT 50/50",
+      "tracked": 320.1,
+      "hot": 4.3,
+      "warm": 2.0,
+      "cold": 93.7
+    }
+  ],
+  "predictor": {
+    "predictions_sent": 54233249,
+    "offset_found": 54233249,
+    "offset_not_found": 43070433,
+    "train_ok": 258727,
+    "train_total": 269409
+  }
+}

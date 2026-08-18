@@ -1,0 +1,112 @@
+{
+  "profiles": [
+    {
+      "workload": "primesim",
+      "arm": "no MEXT",
+      "arm_key": "baseline",
+      "scrapes": 7,
+      "settled": true,
+      "tracked_gb": 348.1,
+      "hot_gb": 0.6,
+      "warm_gb": 1.4,
+      "cold_gb": 346.2,
+      "hot_pct": 0.2,
+      "warm_pct": 0.4,
+      "cold_pct": 99.4,
+      "buckets_gb": {
+        "<15 sec": 0.6,
+        "<1 min": 0.1,
+        "<2 min": 0.2,
+        "<3 min": 0.3,
+        "<5 min": 0.7,
+        ">=5 min": 346.2
+      }
+    },
+    {
+      "workload": "primesim",
+      "arm": "MEXT 50/50",
+      "arm_key": "mext5050",
+      "scrapes": 40,
+      "settled": true,
+      "tracked_gb": 347.6,
+      "hot_gb": 0.6,
+      "warm_gb": 1.5,
+      "cold_gb": 345.4,
+      "hot_pct": 0.2,
+      "warm_pct": 0.4,
+      "cold_pct": 99.4,
+      "buckets_gb": {
+        "<15 sec": 0.6,
+        "<1 min": 0.2,
+        "<2 min": 0.2,
+        "<3 min": 0.1,
+        "<5 min": 1.0,
+        ">=5 min": 345.4
+      }
+    },
+    {
+      "workload": "sta",
+      "arm": "no MEXT",
+      "arm_key": "baseline",
+      "scrapes": 27,
+      "settled": true,
+      "tracked_gb": 410.3,
+      "hot_gb": 15.5,
+      "warm_gb": 0.2,
+      "cold_gb": 394.6,
+      "hot_pct": 3.8,
+      "warm_pct": 0.1,
+      "cold_pct": 96.2,
+      "buckets_gb": {
+        "<15 sec": 15.5,
+        "<1 min": 0.1,
+        "<2 min": 0.1,
+        "<3 min": 0.1,
+        "<5 min": 0.0,
+        ">=5 min": 394.6
+      }
+    },
+    {
+      "workload": "sta",
+      "arm": "MEXT 50/50",
+      "arm_key": "mext5050",
+      "scrapes": 13,
+      "settled": true,
+      "tracked_gb": 320.1,
+      "hot_gb": 13.8,
+      "warm_gb": 6.4,
+      "cold_gb": 299.9,
+      "hot_pct": 4.3,
+      "warm_pct": 2.0,
+      "cold_pct": 93.7,
+      "buckets_gb": {
+        "<15 sec": 13.8,
+        "<1 min": 0.2,
+        "<2 min": 0.1,
+        "<3 min": 0.1,
+        "<5 min": 6.0,
+        ">=5 min": 299.9
+      }
+    }
+  ],
+  "ab": [
+    {
+      "workload": "primesim",
+      "baseline_s": 78.17,
+      "mext_s": 80.06,
+      "pct_of_pure_dram": 97.6,
+      "slowdown_x": 1.02,
+      "cold_pct_mext": 99.4,
+      "cold_demand_gbps": 0.63
+    },
+    {
+      "workload": "sta",
+      "baseline_s": 29.3,
+      "mext_s": 41.64,
+      "pct_of_pure_dram": 70.4,
+      "slowdown_x": 1.42,
+      "cold_pct_mext": 93.7,
+      "cold_demand_gbps": 1182.03
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "host": "labhost",
+  "utc": "2026-08-09T10:11:11Z",
+  "kernel": "6.8.0-136-generic",
+  "total_gb": 772,
+  "dram_gb": 383,
+  "mext_gb": 389,
+  "mextd_active": "yes",
+  "dram_capped": "yes",
+  "cmdline": "BOOT_IMAGE=/vmlinuz-6.8.0-136-generic root=/dev/mapper/ubuntu--vg-ubuntu--lv ro nvme_core.multipath=N console=tty1 console=ttyS0,115200n8 memmap=0x5e82800000!0x5e40000000 isolcpus=1,2",
+  "suite": "ab_ramview",
+  "arm": "mext5050",
+  "runs": "3",
+  "footprint_gb": "410"
+}

@@ -1,0 +1,5 @@
+workload,phase,epoch
+primesim_mem,start,1786270957
+primesim_mem,stop,1786271484
+sta_mem,start,1786271499
+sta_mem,stop,1786271895

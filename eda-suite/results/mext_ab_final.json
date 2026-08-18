@@ -1,0 +1,91 @@
+{
+  "note": "Fixed primesim_mem (RESULTS_LOG 7.17-7.19) + sta_mem. Both arms measured, 410 GB footprint, 755 GB DRAM vs 383+389 GB MEXT.",
+  "primesim": {
+    "label": "PrimeSim / HSPICE",
+    "unit": "timesteps",
+    "points": [
+      {
+        "n": 2000,
+        "base": 9.41,
+        "mext": 78.94,
+        "delta": 69.53,
+        "pct": 11.9
+      },
+      {
+        "n": 5000,
+        "base": 21.13,
+        "mext": 114.35,
+        "delta": 93.22,
+        "pct": 18.5
+      },
+      {
+        "n": 20000,
+        "base": 79.57,
+        "mext": 175.66,
+        "delta": 96.09,
+        "pct": 45.3
+      },
+      {
+        "n": 60000,
+        "base": 235.56,
+        "mext": 326.02,
+        "delta": 90.46,
+        "pct": 72.3
+      },
+      {
+        "n": 150000,
+        "base": 586.98,
+        "mext": 696.98,
+        "delta": 110.0,
+        "pct": 84.2
+      }
+    ]
+  },
+  "primetime": {
+    "label": "PrimeTime / Tempus",
+    "unit": "corners",
+    "points": [
+      {
+        "n": 3000,
+        "base": 28.98,
+        "mext": 41.48,
+        "delta": 12.5,
+        "pct": 69.9
+      },
+      {
+        "n": 12000,
+        "base": 119.91,
+        "mext": 127.52,
+        "delta": 7.61,
+        "pct": 94.0
+      }
+    ]
+  },
+  "headline": [
+    {
+      "tool": "PrimeTime / Tempus",
+      "sub": "multi-corner STA, 12 000 corners",
+      "base": 119.91,
+      "mext": 127.52,
+      "pct": 94.0,
+      "delta": 7.61,
+      "cost": 6.3
+    },
+    {
+      "tool": "PrimeSim / HSPICE",
+      "sub": "SPICE transient, 150 000 timesteps",
+      "base": 586.98,
+      "mext": 696.98,
+      "pct": 84.2,
+      "delta": 110.0,
+      "cost": 18.7
+    }
+  ],
+  "predictor": {
+    "sent": 76578565,
+    "found": 76578565,
+    "not_found": 43438515,
+    "train_ok": 225207,
+    "train_total": 374037
+  }
+}

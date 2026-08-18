@@ -1,0 +1,15 @@
+workload,run,kept,time_s,cold_demand_GBps
+redhawk_mem,1,no,350.26,1.0842
+redhawk_mem,2,yes,361.87,1.0494
+formality_mem,1,no,87.82,9.3284
+formality_mem,2,yes,89.02,9.2026
+primesim_mem,1,no,81.24,0.6215
+primesim_mem,2,yes,80.60,0.6265
+synth_mem,1,no,144.15,29587.8262
+synth_mem,2,yes,142.04,30027.7324
+atpg_mem,1,no,345.93,1.1803
+atpg_mem,2,yes,367.68,1.1105
+vcs_mem,1,no,108.61,420.2161
+vcs_mem,2,yes,101.58,453.3448
+calibre_mem,1,yes,1028,CENSORED_LOWER_BOUND
+calibre_mem,1,FAILED,,
